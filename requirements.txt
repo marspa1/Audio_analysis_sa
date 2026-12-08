@@ -1,0 +1,9 @@
+numpy
+scipy
+soundfile
+matplotlib
+ipympl
+ipywidgets
+anywidget
+ipyfilechooser
+voila
